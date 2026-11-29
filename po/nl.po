@@ -1,0 +1,695 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-11-29 22:22+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "Als je niet opslaat, gaan je wijzigingen verloren."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "Alles weggooien"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "Niet opslaan"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "Opslaan"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "Wijzigingen in “{name}” opslaan?"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "Wijzigingen in {n} document opslaan?"
+msgstr[1] "Wijzigingen in {n} documenten opslaan?"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "Systeem-monospace"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "Lettertype"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "Systeem"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} pt"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "Grootte"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "Tabbreedte"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Spaties invoegen in plaats van tabs"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "Automatisch inspringen"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "Regels afbreken"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "Regelnummers"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "Huidige regel markeren"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "Witruimte tonen"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "Haakjes koppelen"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "Instellingen"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "Het bestand bestaat niet."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "Dit is een map."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "Naamloos"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "Bestaand bestand {path} is niet schrijfbaar"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "“{name}” terugzetten?"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "Opnieuw openen met {encoding}?"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "Je niet-opgeslagen wijzigingen gaan verloren."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "Terugzetten"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "Opnieuw openen"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "Opnieuw"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "Knippen"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "Plakken"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "Alles selecteren"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "Teksteditor"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "Opslaan als"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "Openen"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "Over Teksteditor"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "Instellingen…"
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "Teksteditor verbergen"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "Teksteditor afsluiten"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "Bestand"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "Nieuw tabblad"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "Nieuw venster"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "Openen…"
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "Recent openen"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "Recente bestanden wissen"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "Tabblad sluiten"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "Venster sluiten"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "Opslaan als…"
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "Alles opslaan"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "Terugzetten naar opgeslagen versie…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "Bewerken"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "Inspringen"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "Inspringing verkleinen"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "Zoeken…"
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "Vervangen…"
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "Volgende zoeken"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "Vorige zoeken"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "Ga naar regel…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "Weergave"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "Regelafbreking"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "Inzoomen"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "Uitzoomen"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "Werkelijke grootte"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Schermvullende weergave"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Schermvullende weergave verlaten"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "Venster"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "Minimaliseren"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "Zoomen"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "Vorig tabblad tonen"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "Volgend tabblad tonen"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "Een eenvoudige editor voor platte tekst"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "Pad kopiëren"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "Tonen in map"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col" abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "Rg {line}, Kol {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position}  ({n} geselecteerd)"
+msgstr[1] "{position}  ({n} geselecteerd)"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "Alleen-lezen"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "Spaties: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "Tabbreedte: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "Inspringen met spaties"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "Inspringen met tabs"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "Breedte: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Klassieke Mac (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "Opnieuw openen met codering"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "Opslaan met codering"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "Byte Order Mark"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "Het bestand is op de schijf gewijzigd. Nu opslaan zou die wijziging overschrijven."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "Mijn versie behouden"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "Opnieuw laden"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "Het bestand is verwijderd of verplaatst. Je tekst staat er nog."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "Sluiten"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "Sommige tekens konden niet als {encoding} worden gelezen en worden getoond als �."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "Sluiten"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "Codering kiezen…"
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr "Dit bestand lijkt geen tekst te zijn. Bewerken kan het beschadigen."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "Toch bewerken"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "Je hebt geen toestemming om dit bestand op te slaan."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "Je hebt geen toestemming om dit bestand te openen."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "Opnieuw proberen"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "Het bestand kan niet worden geopend."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "Het bestand kan niet worden geopend. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "Het bestand is te groot om te openen (meer dan 256 MB)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "Het bestand kan niet worden opgeslagen."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "Het bestand kan niet worden opgeslagen. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr "Sommige tekens kunnen niet als {encoding} worden opgeslagen. Er is niets opgeslagen."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "Opslaan als UTF-8"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "Syntaxismarkering staat uit voor dit grote bestand."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "Toch markeren"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Saving would replace the characters that could not be read as {encoding}."
+msgstr "Opslaan zou de tekens vervangen die niet als {encoding} konden worden gelezen."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "Toch opslaan"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr "Dit bestand gebruikt gemengde regeleinden. Bij opslaan wordt overal {ending} gebruikt."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "OK"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "{n} keer vervangen"
+msgstr[1] "{n} keer vervangen"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "Zoeken"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "Hoofdlettergevoelig"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "Hele woorden"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "Reguliere expressie"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "In selectie"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "Vervangen door"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "Vervangen"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "Alles vervangen"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "Ongeldig"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "Doorgelopen"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "Geen overeenkomsten"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index} van {count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} overeenkomst"
+msgstr[1] "{n} overeenkomsten"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "Ga naar regel (1–{count}), :kolom"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "“{name}” openen…"
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "Platte tekst"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "Unicode (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "Unicode (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "Chinees vereenvoudigd (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "Chinees traditioneel (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "Chinees traditioneel (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "Japans (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "Japans (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "Koreaans (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "West-Europees (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "West-Europees (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "West-Europees (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "Centraal-Europees (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "Centraal-Europees (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "Cyrillisch (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "Cyrillisch (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "Cyrillisch (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "Grieks (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "Turks (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "Hebreeuws (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "Arabisch (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "Baltisch (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "Vietnamees (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "Thai (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "Platte tekstbestanden bewerken"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "Tekst;Editor;Platte tekst;Notities;Code;Text;Plain;Notes;"

@@ -1,0 +1,699 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-11-29 12:00+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "Якщо не зберегти, ваші зміни буде втрачено."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "Відкинути все"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "Не зберігати"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "Зберегти"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "Зберегти зміни в «{name}»?"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "Зберегти зміни в {n} документі?"
+msgstr[1] "Зберегти зміни в {n} документах?"
+msgstr[2] "Зберегти зміни в {n} документах?"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "Системний моноширинний"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "Шрифт"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "Системний"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} пт"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "Розмір"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "Ширина табуляції"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Вставляти пробіли замість табуляції"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "Автоматичний відступ"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "Переносити рядки"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "Номери рядків"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "Підсвічувати поточний рядок"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "Показувати пробільні символи"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "Підсвічувати парні дужки"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "Налаштування"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "Файл не існує."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "Це тека."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "Без назви"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "Наявний файл {path} недоступний для запису"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "Повернути «{name}» до збереженого?"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "Відкрити знову в кодуванні {encoding}?"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "Ваші незбережені зміни буде втрачено."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "Повернути"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "Відкрити знову"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "Скасувати дію"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "Повторити"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "Вирізати"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "Копіювати"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "Вставити"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "Видалити"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "Вибрати все"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "Текстовий редактор"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "Зберегти як"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "Відкрити"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "Про застосунок «Текстовий редактор»"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "Налаштування…"
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "Сховати «Текстовий редактор»"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "Вийти з «Текстового редактора»"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "Файл"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "Нова вкладка"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "Нове вікно"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "Відкрити…"
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "Відкрити недавні"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "Очистити недавні файли"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "Закрити вкладку"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "Закрити вікно"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "Зберегти як…"
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "Зберегти все"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "Повернути до збереженого…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "Редагування"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "Збільшити відступ"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "Зменшити відступ"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "Знайти…"
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "Замінити…"
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "Знайти наступне"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "Знайти попереднє"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "Перейти до рядка…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "Вигляд"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "Перенесення слів"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "Збільшити"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "Зменшити"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "Фактичний розмір"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Увімкнути повноекранний режим"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Вийти з повноекранного режиму"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "Вікно"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "Згорнути"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "Масштабувати"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "Показати попередню вкладку"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "Показати наступну вкладку"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "Простий редактор звичайного тексту"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "Копіювати шлях"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "Показати в теці"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col" abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "Рд {line}, Ст {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position}  (вибрано {n})"
+msgstr[1] "{position}  (вибрано {n})"
+msgstr[2] "{position}  (вибрано {n})"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "Лише читання"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "Пробіли: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "Ширина табуляції: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "Відступ пробілами"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "Відступ табуляцією"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "Ширина: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Класичний Mac (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "Відкрити знову в кодуванні"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "Зберегти в кодуванні"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "Позначка порядку байтів"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "Файл змінено на диску. Якщо зберегти зараз, цю зміну буде перезаписано."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "Залишити мою версію"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "Перезавантажити"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "Файл видалено або переміщено. Ваш текст залишається тут."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "Закрити"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "Деякі символи не вдалося прочитати як {encoding}, тому вони показані як �."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "Закрити"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "Вибрати кодування…"
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr "Цей файл не схожий на текстовий. Його редагування може пошкодити файл."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "Однаково редагувати"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "У вас немає дозволу на збереження цього файлу."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "У вас немає дозволу на відкриття цього файлу."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "Повторити спробу"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "Не вдалося відкрити файл."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "Не вдалося відкрити файл. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "Файл завеликий для відкриття (понад 256 MB)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "Не вдалося зберегти файл."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "Не вдалося зберегти файл. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr "Деякі символи неможливо зберегти в кодуванні {encoding}. Нічого не збережено."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "Зберегти як UTF-8"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "Підсвічування синтаксису для цього великого файлу вимкнено."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "Однаково підсвічувати"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Saving would replace the characters that could not be read as {encoding}."
+msgstr "Збереження замінить символи, які не вдалося прочитати як {encoding}."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "Однаково зберегти"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr "У цьому файлі змішано символи кінця рядка. Під час збереження всюди буде використано {ending}."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "Гаразд"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "Замінено {n} входження"
+msgstr[1] "Замінено {n} входження"
+msgstr[2] "Замінено {n} входжень"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "Знайти"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "З урахуванням регістру"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "Цілі слова"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "Регулярний вираз"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "У виділенні"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "Замінити на"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "Замінити"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "Замінити все"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "Недійсний"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "З початку"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "Немає збігів"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index} з {count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} збіг"
+msgstr[1] "{n} збіги"
+msgstr[2] "{n} збігів"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "Перейти до рядка (1–{count}), :стовпець"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "Відкриття «{name}»…"
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "Звичайний текст"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "Юнікод (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "Юнікод (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "Юнікод (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "Китайська спрощена (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "Китайська традиційна (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "Китайська традиційна (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "Японська (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "Японська (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "Корейська (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "Західноєвропейська (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "Західноєвропейська (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "Західноєвропейська (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "Центральноєвропейська (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "Центральноєвропейська (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "Кирилиця (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "Кирилиця (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "Кирилиця (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "Грецька (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "Турецька (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "Іврит (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "Арабська (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "Балтійська (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "В’єтнамська (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "Тайська (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "Редагування файлів звичайного тексту"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "Текст;Редактор;Звичайний;Нотатки;Код;Text;Editor;"
