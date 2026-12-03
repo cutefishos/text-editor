@@ -1,0 +1,708 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos/text-editor/issues\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-12-03 21:16+0100\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "Om du inte sparar kommer dina ändringar att gå förlorade."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "Kasta alla"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "Spara inte"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "Spara"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "Vill du spara ändringar i \"{name}\"?"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "Vill du spara ändringar i {n} dokument?"
+msgstr[1] "Vill du spara ändringar i {n} dokument?"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "Systemets fastbreddsteckensnitt"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "Teckensnitt"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in
+#. points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "System"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} pt"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "Storlek"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "Flikens bredd"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Infoga blanksteg i stället för tabbar"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "Automatiskt indrag"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "Radbryt rader"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "Radnummer"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "Markera aktuell linje"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "Visa blanksteg"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "Matcha parenteser"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "Inställningar"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "Filen finns inte."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "Det här är en mapp."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "Namnlös"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "Befintlig fil {path} är inte skrivbar"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "Vill du återställa \"{name}\"?"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "Öppna igen med {encoding}?"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "Dina osparade ändringar kommer att gå förlorade."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "Återgå"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "Öppna igen"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "Ångra"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "Gör om"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "Klipp"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "Kopiera"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "Klistra in"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "Ta bort"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "Markera allt"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "Textredigerare"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "Spara som"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "Öppna"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "Om textredigeraren"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "Inställningar..."
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "Dölj textredigerare"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "Avsluta textredigeraren"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "Arkiv"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "Ny flik"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "Nytt fönster"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "Öppna..."
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "Öppna senaste"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "Rensa de senaste filerna"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "Stäng flik"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "Stäng fönstret"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "Spara som..."
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "Spara alla"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "Återställ till sparad version…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "Redigera"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "Indrag"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "Minska indrag"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "Hitta..."
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "Byt ut..."
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "Hitta nästa"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "Hitta föregående"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "Gå till rad…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "Visa"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "Automatisk radbrytning"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "Zooma in"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "Zooma ut"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "Verklig storlek"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Öppna helskärm"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Avsluta helskärm"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "Fönster"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "Minimera"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "Zooma"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "Visa föregående flik"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "Visa nästa flik"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "En enkel redigerare för vanlig text"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "Kopiera sökväg"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "Visa i mapp"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col"
+#. abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "Rad {line}, kolumn {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position} ({n} markerat)"
+msgstr[1] "{position} ({n} markerade)"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "Skrivskyddad"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "Utrymmen: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "Flikbredd: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "Indrag med mellanslag"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "Indrag med flikar"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "Bredd: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Klassisk Mac (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "Öppna igen med kodning"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "Spara med teckenkodning"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "Byteordningsmarkör"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "Filen har ändrats på disken. Om du sparar nu skrivs ändringen över."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "Behåll min version"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "Ladda om"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "Filen togs bort eller flyttades. Din text finns fortfarande kvar."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "Stäng"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "Vissa tecken kunde inte läsas som {encoding} och visas som �."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "Avvisa"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "Välj kodning..."
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr ""
+"Filen verkar inte innehålla text. Om du redigerar den kan innehållet skadas."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "Redigera i alla fall"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "Du har inte behörighet att spara den här filen."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "Du har inte behörighet att öppna den här filen."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "Försök igen"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "Det gick inte att öppna filen."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "Filen kunde inte öppnas. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "Filen är för stor för att öppnas (mer än 256 MB)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "Det gick inte att spara filen."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "Filen kunde inte sparas. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr ""
+"Vissa tecken kan inte sparas med teckenkodningen {encoding}. Inget sparades."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "Spara som UTF-8"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "Syntaxmarkering är avstängd för den här stora filen."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "Markera ändå"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid ""
+"Saving would replace the characters that could not be read as {encoding}."
+msgstr ""
+"Att spara skulle ersätta de tecken som inte kunde läsas som {encoding}."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "Spara ändå"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr ""
+"Filen innehåller olika radslut. Om du sparar används {ending} genom hela "
+"filen."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "OK"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "Ersatte {n} förekomst"
+msgstr[1] "Ersatte {n} förekomster"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "Hitta"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "Skiftlägeskänslig"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "Hela ord"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "Reguljärt uttryck"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "I urval"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "Byt ut med"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "Byt ut"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "Byt ut alla"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular
+#. expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "Ogiltig sökning"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the
+#. other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "Sökningen fortsatte från början"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "Inga matchningar"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index} av {count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} träff"
+msgstr[1] "{n} träffar"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the
+#. line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "Gå till rad (1–{count}), :kolumn"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "Öppnar \"{name}\"..."
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "Vanlig text"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as
+#. it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "Unicode (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "Unicode (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "Kinesiska förenklad (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "Traditionell kinesiska (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "Traditionell kinesiska (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "Japansk (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "Japansk (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "Koreansk (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "Västeuropeisk (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "Västeuropeisk (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "Västeuropeisk (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "Centraleuropeisk (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "Centraleuropeisk (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "Kyrillisk (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "Kyrillisk (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "Kyrillisk (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "Grekiska (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "Turkiska (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "Hebreiska (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "Arabiska (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "Baltisk (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "Vietnamesisk (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "Thailändsk (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "Redigera vanliga textfiler"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "Text;Redaktör;Oformaterad;Anteckningar;Kod;"
