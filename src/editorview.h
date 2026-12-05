@@ -13,6 +13,7 @@
 #include "base/timer.h"
 #include "ui/glyph_run.h"
 #include "ui/scroller.h"
+#include "ui/theme.h"
 #include "ui/view.h"
 
 #include <functional>
@@ -237,7 +238,7 @@ private:
     bool m_matchBrackets = true;
     bool m_autoIndent = true;
     bool m_dark = false;
-    cutefish::ui::Color m_accent = cutefish::ui::Color::rgb(0x3385FF);
+    cutefish::ui::Color m_accent = cutefish::ui::accent::blue;
     SyntaxTheme m_theme;
     double m_sidePadding = 12;
     double m_occludedLeft = 0;
