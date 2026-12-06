@@ -1,0 +1,712 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos/text-editor/issues\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-12-06 18:15+0200\n"
+"Last-Translator: Ayman Salem <slayerbuggy9@gmail.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "إذا لم تحفظ، فستفقد تغييراتك."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "تجاهل الكل"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "عدم الحفظ"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "حفظ"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "هل تريد حفظ التغييرات في \"{name}\"؟"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "هل تريد حفظ التغييرات في {n} مستند؟"
+msgstr[1] "هل تريد حفظ التغييرات في مستند واحد؟"
+msgstr[2] "هل تريد حفظ التغييرات في مستندين؟"
+msgstr[3] "هل تريد حفظ التغييرات في {n} مستندات؟"
+msgstr[4] "هل تريد حفظ التغييرات في {n} مستندًا؟"
+msgstr[5] "هل تريد حفظ التغييرات في {n} مستند؟"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "خط النظام أحادي العرض"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "الخط"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "النظام"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} نقطة"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "الحجم"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "عرض علامة الجدولة"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "إدراج مسافات بدلًا من علامات الجدولة"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "المسافة البادئة التلقائية"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "التفاف الأسطر"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "أرقام الأسطر"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "تمييز السطر الحالي"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "إظهار المسافات البيضاء"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "مطابقة الأقواس"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "الملف غير موجود."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "هذا مجلد."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "بدون عنوان"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "الملف الموجود {path} غير قابل للكتابة"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "هل تريد استرجاع \"{name}\"؟"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "هل تريد إعادة الفتح بالترميز {encoding}؟"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "ستفقد تغييراتك غير المحفوظة."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "استرجاع"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "إعادة الفتح"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "تراجع"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "إعادة"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "قص"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "نسخ"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "لصق"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "حذف"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "تحديد الكل"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "محرر النصوص"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "حفظ باسم"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "فتح"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "حول محرر النصوص"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "الإعدادات…"
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "إخفاء محرر النصوص"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "إنهاء محرر النصوص"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "ملف"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "علامة تبويب جديدة"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "نافذة جديدة"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "فتح…"
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "فتح الملفات الحديثة"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "مسح الملفات الحديثة"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "إغلاق علامة التبويب"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "إغلاق النافذة"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "حفظ باسم…"
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "حفظ الكل"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "استرجاع النسخة المحفوظة…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "تحرير"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "زيادة المسافة البادئة"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "إنقاص المسافة البادئة"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "بحث…"
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "استبدال…"
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "البحث عن التالي"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "البحث عن السابق"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "الانتقال إلى سطر…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "عرض"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "التفاف الكلمات"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "تكبير"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "تصغير"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "الحجم الفعلي"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "دخول ملء الشاشة"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "الخروج من ملء الشاشة"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "نافذة"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "تصغير"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "تكبير/تصغير"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "إظهار علامة التبويب السابقة"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "إظهار علامة التبويب التالية"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "محرر بسيط للنصوص العادية"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "نسخ المسار"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "إظهار في المجلد"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col" abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "سطر {line}، عمود {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position}  (تم تحديد {n})"
+msgstr[1] "{position}  (تم تحديد {n})"
+msgstr[2] "{position}  (تم تحديد {n})"
+msgstr[3] "{position}  (تم تحديد {n})"
+msgstr[4] "{position}  (تم تحديد {n})"
+msgstr[5] "{position}  (تم تحديد {n})"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "قراءة فقط"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "المسافات: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "عرض علامة الجدولة: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "الإزاحة بالمسافات"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "الإزاحة بعلامات الجدولة"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "العرض: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Classic Mac (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "إعادة الفتح بالترميز"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "الحفظ بالترميز"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "علامة ترتيب البايت"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "تغيّر الملف على القرص. سيؤدي الحفظ الآن إلى الكتابة فوق ذلك التغيير."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "الاحتفاظ بنسختي"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "إعادة التحميل"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "تم حذف الملف أو نقله. لا يزال نصك موجودًا هنا."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "إغلاق"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "تعذرت قراءة بعض الأحرف بالترميز {encoding} وتظهر كـ �."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "تجاهل"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "اختيار الترميز…"
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr "لا يبدو هذا الملف نصيًا. قد يؤدي تحريره إلى إتلافه."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "التحرير على أي حال"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "ليس لديك إذن لحفظ هذا الملف."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "ليس لديك إذن لفتح هذا الملف."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "تعذر فتح الملف."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "تعذر فتح الملف. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "الملف كبير جدًا بحيث لا يمكن فتحه (أكثر من 256 ميجابايت)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "تعذر حفظ الملف."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "تعذر حفظ الملف. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr "لا يمكن حفظ بعض الأحرف بالترميز {encoding}. لم يتم حفظ أي شيء."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "الحفظ بترميز UTF-8"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "تم إيقاف تمييز الصيغة لهذا الملف الكبير."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "التمييز على أي حال"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Saving would replace the characters that could not be read as {encoding}."
+msgstr "سيؤدي الحفظ إلى استبدال الأحرف التي تعذرت قراءتها بالترميز {encoding}."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "الحفظ على أي حال"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr "يخلط هذا الملف بين نهايات الأسطر. سيستخدم الحفظ {ending} في كامل الملف."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "موافق"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "تم استبدال {n} تطابق"
+msgstr[1] "تم استبدال تطابق واحد"
+msgstr[2] "تم استبدال تطابقين"
+msgstr[3] "تم استبدال {n} تطابقات"
+msgstr[4] "تم استبدال {n} تطابقًا"
+msgstr[5] "تم استبدال {n} تطابق"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "بحث"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "مطابقة حالة الأحرف"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "كلمات كاملة"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "تعبير نمطي"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "في التحديد"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "استبدال بـ"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "استبدال"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "استبدال الكل"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "غير صالح"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "تم الالتفاف"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "لا توجد تطابقات"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index} من {count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} تطابق"
+msgstr[1] "تطابق واحد"
+msgstr[2] "تطابقان"
+msgstr[3] "{n} تطابقات"
+msgstr[4] "{n} تطابقًا"
+msgstr[5] "{n} تطابق"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "الانتقال إلى السطر (1–{count})، :العمود"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "جارٍ فتح \"{name}\"…"
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "نص عادي"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "يونيكود (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "يونيكود (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "يونيكود (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "الصينية المبسطة (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "الصينية التقليدية (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "الصينية التقليدية (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "اليابانية (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "اليابانية (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "الكورية (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "الغربية (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "الغربية (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "الغربية (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "أوروبا الوسطى (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "أوروبا الوسطى (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "السيريلية (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "السيريلية (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "السيريلية (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "اليونانية (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "التركية (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "العبرية (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "العربية (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "البلطيقية (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "الفيتنامية (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "التايلاندية (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "تحرير ملفات النصوص العادية"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "نص;محرر;عادي;ملاحظات;كود;"
