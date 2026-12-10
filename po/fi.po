@@ -1,0 +1,695 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-11-18 15:15+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "Jos et tallenna, tekemäsi muutokset menetetään."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "Hylkää kaikki"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "Älä tallenna"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "Tallenna"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "Tallennetaanko kohteen ”{name}” muutokset?"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "{n} asiakirjan muutokset tallennetaan?"
+msgstr[1] "{n} asiakirjan muutokset tallennetaan?"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "Järjestelmän tasavälinen fontti"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "Fontti"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "Järjestelmä"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} pt"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "Koko"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "Sarkaimen leveys"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Lisää välilyöntejä sarkainten sijaan"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "Automaattinen sisennys"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "Rivitä rivit"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "Rivinumerot"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "Korosta nykyinen rivi"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "Näytä välilyönnit"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "Täsmää sulkeet"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "Asetukset"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "Tiedostoa ei ole olemassa."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "Tämä on kansio."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "Nimetön"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "Olemassa olevaan tiedostoon {path} ei voi kirjoittaa"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "Palautetaanko kohde ”{name}” tallennettuun versioon?"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "Avataanko uudelleen merkistöllä {encoding}?"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "Tallentamattomat muutokset menetetään."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "Palauta tallennettu versio"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "Avaa uudelleen"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "Kumoa"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "Tee uudelleen"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "Leikkaa"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "Kopioi"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "Liitä"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "Poista"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "Valitse kaikki"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "Tekstimuokkain"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "Tallenna nimellä"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "Avaa"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "Tietoja Tekstimuokkain-sovelluksesta"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "Asetukset…"
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "Kätke Tekstimuokkain"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "Lopeta Tekstimuokkain"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "Tiedosto"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "Uusi välilehti"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "Uusi ikkuna"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "Avaa…"
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "Avaa viimeaikainen"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "Tyhjennä viimeaikaiset tiedostot"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "Sulje välilehti"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "Sulje ikkuna"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "Tallenna nimellä…"
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "Tallenna kaikki"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "Palauta tallennettuun versioon…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "Muokkaa"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "Sisennä"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "Poista sisennys"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "Etsi…"
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "Korvaa…"
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "Etsi seuraava"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "Etsi edellinen"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "Siirry riville…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "Näytä"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "Rivitys"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "Lähennä"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "Loitonna"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "Todellinen koko"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Siirry koko näyttöön"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Poistu koko näytöstä"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "Ikkuna"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "Pienennä"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "Zoomaa"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "Näytä edellinen välilehti"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "Näytä seuraava välilehti"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "Yksinkertainen tekstimuokkain"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "Kopioi polku"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "Näytä kansiossa"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col" abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "Rivi {line}, sarake {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position}  ({n} valittu)"
+msgstr[1] "{position}  ({n} valittuna)"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "Vain luku"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "Välilyöntejä: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "Sarkaimen leveys: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "Sisennä välilyönneillä"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "Sisennä sarkaimilla"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "Leveys: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Perinteinen Mac (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "Avaa uudelleen merkistöllä"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "Tallenna merkistöllä"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "Tavujärjestysmerkki (BOM)"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "Tiedosto on muuttunut levyllä. Tallentaminen korvaisi muutoksen."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "Säilytä oma versio"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "Lataa uudelleen"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "Tiedosto poistettiin tai siirrettiin. Tekstisi on yhä tässä."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "Sulje"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "Joitakin merkkejä ei voitu lukea merkistöllä {encoding}, joten ne näkyvät merkkinä �."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "Kuittaa"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "Valitse merkistö…"
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr "Tämä tiedosto ei vaikuta tekstitiedostolta. Sen muokkaaminen voi vahingoittaa sitä."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "Muokkaa silti"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "Sinulla ei ole oikeutta tallentaa tätä tiedostoa."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "Sinulla ei ole oikeutta avata tätä tiedostoa."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "Yritä uudelleen"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "Tiedostoa ei voitu avata."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "Tiedostoa ei voitu avata. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "Tiedosto on liian suuri avattavaksi (yli 256 Mt)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "Tiedostoa ei voitu tallentaa."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "Tiedostoa ei voitu tallentaa. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr "Joitakin merkkejä ei voi tallentaa merkistöllä {encoding}. Mitään ei tallennettu."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "Tallenna UTF-8-merkistöllä"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "Syntaksin korostus ei ole käytössä suuressa tiedostossa."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "Korosta silti"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Saving would replace the characters that could not be read as {encoding}."
+msgstr "Tallentaminen korvaisi merkit, joita ei voitu lukea merkistöllä {encoding}."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "Tallenna silti"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr "Tiedostossa on erilaisia rivinvaihtoja. Tallennettaessa käytetään kaikkialla muotoa {ending}."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "OK"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "{n} osuma korvattu"
+msgstr[1] "{n} osumaa korvattu"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "Etsi"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "Huomioi kirjainkoko"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "Kokonaiset sanat"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "Säännöllinen lauseke"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "Valinnasta"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "Korvaa tällä"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "Korvaa"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "Korvaa kaikki"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "Virheellinen"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "Siirry alkuun"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "Ei osumia"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index}/{count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} osuma"
+msgstr[1] "{n} osumaa"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "Siirry riville (1–{count}), :sarake"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "Avataan ”{name}”…"
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "Pelkkä teksti"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "Unicode (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "Unicode (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "Yksinkertaistettu kiina (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "Perinteinen kiina (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "Perinteinen kiina (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "Japani (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "Japani (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "Korea (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "Länsieurooppalainen (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "Länsieurooppalainen (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "Länsieurooppalainen (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "Keski-Eurooppa (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "Keski-Eurooppa (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "Kyrillinen (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "Kyrillinen (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "Kyrillinen (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "Kreikka (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "Turkki (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "Heprea (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "Arabia (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "Baltia (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "Vietnam (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "Thai (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "Muokkaa tekstitiedostoja"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "Teksti;Muokkain;Muistiinpanot;Koodi;"
