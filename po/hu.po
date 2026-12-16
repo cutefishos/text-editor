@@ -1,0 +1,695 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-11-18 15:15+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "Ha nem menti, a módosításai elvesznek."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "Összes elvetése"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "Ne mentse"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "Mentés"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "Menti a(z) „{name}” módosításait?"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "Menti {n} dokumentum módosításait?"
+msgstr[1] "Menti {n} dokumentum módosításait?"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "Rendszer rögzített szélességű"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "Betűtípus"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "Rendszer"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} pt"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "Méret"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "Tabulátor szélessége"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Szóközök beszúrása tabulátorok helyett"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "Automatikus behúzás"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "Sorok tördelése"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "Sorszámok"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "Aktuális sor kiemelése"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "Üres karakterek megjelenítése"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "Zárójelek párosítása"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "Beállítások"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "A fájl nem létezik."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "Ez egy mappa."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "Névtelen"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "A meglévő {path} fájl nem írható"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "Visszaállítja a(z) „{name}” fájlt?"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "Újranyitja {encoding} kódolással?"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "A nem mentett módosítások elvesznek."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "Visszaállítás"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "Újranyitás"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "Visszavonás"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "Újra"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "Kivágás"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "Másolás"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "Beillesztés"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "Összes kijelölése"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "Szövegszerkesztő"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "Mentés másként"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "Megnyitás"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "A Szövegszerkesztő névjegye"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "Beállítások…"
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "Szövegszerkesztő elrejtése"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "Kilépés a Szövegszerkesztőből"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "Fájl"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "Új lap"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "Új ablak"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "Megnyitás…"
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "Legutóbbi megnyitása"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "Legutóbbi fájlok törlése"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "Lap bezárása"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "Ablak bezárása"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "Mentés másként…"
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "Összes mentése"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "Visszaállítás a mentett állapotra…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "Behúzás növelése"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "Behúzás csökkentése"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "Keresés…"
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "Csere…"
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "Következő keresése"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "Előző keresése"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "Ugrás sorra…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "Nézet"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "Sortördelés"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "Nagyítás"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "Kicsinyítés"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "Tényleges méret"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "Teljes képernyőre váltás"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "Kilépés a teljes képernyőből"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "Ablak"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "Minimalizálás"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "Nagyítás"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "Előző lap megjelenítése"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "Következő lap megjelenítése"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "Egyszerű szerkesztő egyszerű szövegfájlokhoz"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "Útvonal másolása"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "Megjelenítés mappában"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col" abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "Sor: {line}, oszlop: {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position}  ({n} kijelölve)"
+msgstr[1] "{position}  ({n} kijelölve)"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "Csak olvasható"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "Szóköz: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "Tabulátor: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "Behúzás szóközökkel"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "Behúzás tabulátorokkal"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "Szélesség: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Klasszikus Mac (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "Újranyitás más kódolással"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "Mentés más kódolással"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "Bájtsorrendjel (BOM)"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "A fájl megváltozott a lemezen. A mentés felülírná ezeket a változtatásokat."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "Saját verzió megtartása"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "Újratöltés"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "A fájlt törölték vagy áthelyezték. A szövege továbbra is itt van."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "Néhány karakter nem volt olvasható {encoding} kódolással, ezért � jelenik meg helyettük."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "Elvetés"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "Kódolás választása…"
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr "Ez a fájl nem tűnik szöveges fájlnak. A szerkesztése károsíthatja."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "Szerkesztés mindenképp"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "Nincs jogosultsága a fájl mentéséhez."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "Nincs jogosultsága a fájl megnyitásához."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "Újrapróbálkozás"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "A fájlt nem sikerült megnyitni."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "A fájlt nem sikerült megnyitni. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "A fájl túl nagy a megnyitáshoz (több mint 256 MB)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "A fájlt nem sikerült menteni."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "A fájlt nem sikerült menteni. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr "Néhány karakter nem menthető {encoding} kódolással. Semmi sem lett elmentve."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "Mentés UTF-8-ként"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "A szintaxiskiemelés ki van kapcsolva ehhez a nagy fájlhoz."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "Kiemelés mindenképp"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Saving would replace the characters that could not be read as {encoding}."
+msgstr "A mentés lecserélné azokat a karaktereket, amelyek nem voltak olvashatók {encoding} kódolással."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "Mentés mindenképp"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr "Ez a fájl vegyes sorvégeket tartalmaz. A mentés mindenhol {ending} sorvéget fog használni."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "OK"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "{n} előfordulás lecserélve"
+msgstr[1] "{n} előfordulás lecserélve"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "Keresés"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "Kis- és nagybetűk megkülönböztetése"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "Teljes szavak"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "Reguláris kifejezés"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "Kijelölésben"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "Csere erre"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "Csere"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "Összes cseréje"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "Érvénytelen"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "Körbeért"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "Nincs találat"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index} / {count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "{n} találat"
+msgstr[1] "{n} találat"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "Ugrás sorra (1–{count}), :oszlop"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "„{name}” megnyitása…"
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "Egyszerű szöveg"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "Unicode (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "Unicode (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "Egyszerűsített kínai (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "Hagyományos kínai (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "Hagyományos kínai (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "Japán (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "Japán (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "Koreai (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "Nyugat-európai (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "Nyugat-európai (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "Nyugat-európai (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "Közép-európai (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "Közép-európai (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "Cirill (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "Cirill (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "Cirill (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "Görög (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "Török (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "Héber (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "Arab (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "Balti (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "Vietnami (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "Thai (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "Egyszerű szövegfájlok szerkesztése"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "szöveg;szerkesztő;egyszerű;jegyzetek;kód;"
