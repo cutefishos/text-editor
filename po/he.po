@@ -1,0 +1,695 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-text-editor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-18 15:15+0800\n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/dialogs.cpp
+msgid "If you don't save, your changes will be lost."
+msgstr "ללא שמירה, השינויים שלך יאבדו."
+
+#: src/dialogs.cpp src/pagebars.cpp
+msgid "Cancel"
+msgstr "ביטול"
+
+#: src/dialogs.cpp
+msgid "Discard All"
+msgstr "ויתור על כל השינויים"
+
+#: src/dialogs.cpp
+msgid "Don't Save"
+msgstr "ללא שמירה"
+
+#: src/dialogs.cpp src/editorwindow.cpp src/pagebars.cpp
+msgid "Save"
+msgstr "שמירה"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to “{name}”?"
+msgstr "לשמור את השינויים ב״{name}״?"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "Save changes to {n} document?"
+msgid_plural "Save changes to {n} documents?"
+msgstr[0] "לשמור את השינויים במסמך {n}?"
+msgstr[1] "לשמור את השינויים ב־{n} מסמכים?"
+
+#: src/dialogs.cpp
+msgid "System Monospace"
+msgstr "גופן המערכת ברוחב קבוע"
+
+#: src/dialogs.cpp
+msgid "Font"
+msgstr "גופן"
+
+#. TRANSLATORS: the system's default font size, first in a list of sizes in points.
+#: src/dialogs.cpp
+msgid "System"
+msgstr "מערכת"
+
+#: src/dialogs.cpp
+#, python-brace-format
+msgid "{size} pt"
+msgstr "{size} נק׳"
+
+#: src/dialogs.cpp
+msgid "Size"
+msgstr "גודל"
+
+#: src/dialogs.cpp
+msgid "Tab Width"
+msgstr "רוחב טאב"
+
+#: src/dialogs.cpp
+msgid "Insert Spaces Instead of Tabs"
+msgstr "הוספת רווחים במקום טאבים"
+
+#: src/dialogs.cpp
+msgid "Automatic Indentation"
+msgstr "הזחה אוטומטית"
+
+#: src/dialogs.cpp
+msgid "Wrap Lines"
+msgstr "גלישת שורות"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Line Numbers"
+msgstr "מספרי שורות"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Highlight Current Line"
+msgstr "הדגשת השורה הנוכחית"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Show Whitespace"
+msgstr "הצגת תווי רווח"
+
+#: src/dialogs.cpp src/editorwindow.cpp
+msgid "Match Brackets"
+msgstr "התאמת סוגריים"
+
+#: src/dialogs.cpp
+msgid "Settings"
+msgstr "הגדרות"
+
+#: src/document.cpp
+msgid "The file does not exist."
+msgstr "הקובץ אינו קיים."
+
+#: src/document.cpp
+msgid "This is a folder."
+msgstr "זוהי תיקייה."
+
+#: src/document.cpp src/editorwindow.cpp
+msgid "Untitled"
+msgstr "ללא שם"
+
+#: src/document.cpp
+#, python-brace-format
+msgid "Existing file {path} is not writable"
+msgstr "לא ניתן לכתוב לקובץ הקיים {path}"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Revert “{name}”?"
+msgstr "לשחזר את ״{name}״ לגרסה השמורה?"
+
+#: src/editorpage.cpp
+#, python-brace-format
+msgid "Reopen with {encoding}?"
+msgstr "לפתוח מחדש בקידוד {encoding}?"
+
+#: src/editorpage.cpp
+msgid "Your unsaved changes will be lost."
+msgstr "השינויים שלא נשמרו יאבדו."
+
+#: src/editorpage.cpp
+msgid "Revert"
+msgstr "שחזור"
+
+#: src/editorpage.cpp
+msgid "Reopen"
+msgstr "פתיחה מחדש"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Undo"
+msgstr "ביטול פעולה"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Redo"
+msgstr "ביצוע חוזר"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Cut"
+msgstr "גזירה"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Copy"
+msgstr "העתקה"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Paste"
+msgstr "הדבקה"
+
+#: src/editorpage.cpp
+msgid "Delete"
+msgstr "מחיקה"
+
+#: src/editorpage.cpp src/editorwindow.cpp
+msgid "Select All"
+msgstr "בחירת הכול"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "Text Editor"
+msgstr "עורך טקסט"
+
+#: src/editorwindow.cpp
+msgid "Save As"
+msgstr "שמירה בשם"
+
+#: src/editorwindow.cpp
+msgid "Open"
+msgstr "פתיחה"
+
+#: src/editorwindow.cpp
+msgid "About Text Editor"
+msgstr "על עורך הטקסט"
+
+#: src/editorwindow.cpp
+msgid "Settings…"
+msgstr "הגדרות…"
+
+#: src/editorwindow.cpp
+msgid "Hide Text Editor"
+msgstr "הסתרת עורך הטקסט"
+
+#: src/editorwindow.cpp
+msgid "Quit Text Editor"
+msgstr "יציאה מעורך הטקסט"
+
+#: src/editorwindow.cpp
+msgid "File"
+msgstr "קובץ"
+
+#: src/editorwindow.cpp
+msgid "New Tab"
+msgstr "לשונית חדשה"
+
+#: src/editorwindow.cpp cutefish-text-editor.desktop
+msgid "New Window"
+msgstr "חלון חדש"
+
+#: src/editorwindow.cpp
+msgid "Open…"
+msgstr "פתיחה…"
+
+#: src/editorwindow.cpp
+msgid "Open Recent"
+msgstr "פתיחת קובץ אחרון"
+
+#: src/editorwindow.cpp
+msgid "Clear Recent Files"
+msgstr "ניקוי רשימת הקבצים האחרונים"
+
+#: src/editorwindow.cpp
+msgid "Close Tab"
+msgstr "סגירת לשונית"
+
+#: src/editorwindow.cpp
+msgid "Close Window"
+msgstr "סגירת חלון"
+
+#: src/editorwindow.cpp src/pagebars.cpp
+msgid "Save As…"
+msgstr "שמירה בשם…"
+
+#: src/editorwindow.cpp
+msgid "Save All"
+msgstr "שמירת הכול"
+
+#: src/editorwindow.cpp
+msgid "Revert to Saved…"
+msgstr "שחזור לגרסה השמורה…"
+
+#: src/editorwindow.cpp
+msgid "Edit"
+msgstr "עריכה"
+
+#: src/editorwindow.cpp
+msgid "Indent"
+msgstr "הגדלת הזחה"
+
+#: src/editorwindow.cpp
+msgid "Unindent"
+msgstr "הקטנת הזחה"
+
+#: src/editorwindow.cpp
+msgid "Find…"
+msgstr "חיפוש…"
+
+#: src/editorwindow.cpp
+msgid "Replace…"
+msgstr "החלפה…"
+
+#: src/editorwindow.cpp
+msgid "Find Next"
+msgstr "חיפוש הבא"
+
+#: src/editorwindow.cpp
+msgid "Find Previous"
+msgstr "חיפוש הקודם"
+
+#: src/editorwindow.cpp
+msgid "Go to Line…"
+msgstr "מעבר לשורה…"
+
+#: src/editorwindow.cpp
+msgid "View"
+msgstr "תצוגה"
+
+#: src/editorwindow.cpp
+msgid "Word Wrap"
+msgstr "גלישת מילים"
+
+#: src/editorwindow.cpp
+msgid "Zoom In"
+msgstr "הגדלה"
+
+#: src/editorwindow.cpp
+msgid "Zoom Out"
+msgstr "הקטנה"
+
+#: src/editorwindow.cpp
+msgid "Actual Size"
+msgstr "גודל מקורי"
+
+#: src/editorwindow.cpp
+msgid "Enter Full Screen"
+msgstr "מעבר למסך מלא"
+
+#: src/editorwindow.cpp
+msgid "Exit Full Screen"
+msgstr "יציאה ממסך מלא"
+
+#: src/editorwindow.cpp
+msgid "Window"
+msgstr "חלון"
+
+#: src/editorwindow.cpp
+msgid "Minimize"
+msgstr "מזעור"
+
+#: src/editorwindow.cpp
+msgid "Zoom"
+msgstr "שינוי גודל"
+
+#: src/editorwindow.cpp
+msgid "Show Previous Tab"
+msgstr "הצגת הלשונית הקודמת"
+
+#: src/editorwindow.cpp
+msgid "Show Next Tab"
+msgstr "הצגת הלשונית הבאה"
+
+#: src/editorwindow.cpp
+msgid "A simple editor for plain text"
+msgstr "עורך פשוט לטקסט רגיל"
+
+#: src/editorwindow.cpp
+msgid "Copy Path"
+msgstr "העתקת הנתיב"
+
+#: src/editorwindow.cpp
+msgid "Show in Folder"
+msgstr "הצגה בתיקייה"
+
+#. TRANSLATORS: the cursor position in the status bar; "Ln" and "Col" abbreviate line and column.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Ln {line}, Col {column}"
+msgstr "שורה {line}, עמודה {column}"
+
+#. TRANSLATORS: {position} is the cursor position, such as "Ln 3, Col 7".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{position}  ({n} selected)"
+msgid_plural "{position}  ({n} selected)"
+msgstr[0] "{position}  (נבחר תו {n})"
+msgstr[1] "{position}  (נבחרו {n} תווים)"
+
+#: src/pagebars.cpp
+msgid "Read-Only"
+msgstr "לקריאה בלבד"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Spaces: {width}"
+msgstr "רווחים: {width}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Tab Width: {width}"
+msgstr "רוחב טאב: {width}"
+
+#: src/pagebars.cpp
+msgid "Indent with Spaces"
+msgstr "הזחה ברווחים"
+
+#: src/pagebars.cpp
+msgid "Indent with Tabs"
+msgstr "הזחה בטאבים"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Width: {width}"
+msgstr "רוחב: {width}"
+
+#: src/pagebars.cpp
+msgid "Unix (LF)"
+msgstr "Unix (LF)"
+
+#: src/pagebars.cpp
+msgid "Windows (CRLF)"
+msgstr "Windows (CRLF)"
+
+#: src/pagebars.cpp
+msgid "Classic Mac (CR)"
+msgstr "Mac קלאסי (CR)"
+
+#: src/pagebars.cpp
+msgid "Reopen with Encoding"
+msgstr "פתיחה מחדש בקידוד"
+
+#: src/pagebars.cpp
+msgid "Save with Encoding"
+msgstr "שמירה בקידוד"
+
+#: src/pagebars.cpp
+msgid "Byte Order Mark"
+msgstr "סימן סדר בתים"
+
+#: src/pagebars.cpp
+msgid "The file has changed on disk. Saving now would overwrite that change."
+msgstr "הקובץ השתנה בדיסק. שמירה כעת תדרוס את השינוי הזה."
+
+#: src/pagebars.cpp
+msgid "Keep My Version"
+msgstr "שמירת הגרסה שלי"
+
+#: src/pagebars.cpp
+msgid "Reload"
+msgstr "טעינה מחדש"
+
+#: src/pagebars.cpp
+msgid "The file was deleted or moved. Your text is still here."
+msgstr "הקובץ נמחק או הועבר. הטקסט שלך עדיין כאן."
+
+#: src/pagebars.cpp
+msgid "Close"
+msgstr "סגירה"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters could not be read as {encoding} and show as �."
+msgstr "חלק מהתווים לא נקראו בקידוד {encoding} ומוצגים כ־�."
+
+#: src/pagebars.cpp
+msgid "Dismiss"
+msgstr "סגירה"
+
+#: src/pagebars.cpp
+msgid "Choose Encoding…"
+msgstr "בחירת קידוד…"
+
+#: src/pagebars.cpp
+msgid "This file does not look like text. Editing it could damage it."
+msgstr "נראה שזה אינו קובץ טקסט. עריכתו עלולה לפגוע בו."
+
+#: src/pagebars.cpp
+msgid "Edit Anyway"
+msgstr "עריכה בכל זאת"
+
+#: src/pagebars.cpp
+msgid "You do not have permission to save this file."
+msgstr "אין לך הרשאה לשמור קובץ זה."
+
+#: src/pagebars.cpp
+msgid "You do not have permission to open this file."
+msgstr "אין לך הרשאה לפתוח קובץ זה."
+
+#: src/pagebars.cpp
+msgid "Retry"
+msgstr "ניסיון נוסף"
+
+#: src/pagebars.cpp
+msgid "The file could not be opened."
+msgstr "לא ניתן לפתוח את הקובץ."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be opened. {error}"
+msgstr "לא ניתן לפתוח את הקובץ. {error}"
+
+#: src/pagebars.cpp
+msgid "The file is too large to open (more than 256 MB)."
+msgstr "הקובץ גדול מכדי לפתוח אותו (מעל 256 מ״ב)."
+
+#: src/pagebars.cpp
+msgid "The file could not be saved."
+msgstr "לא ניתן לשמור את הקובץ."
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "The file could not be saved. {error}"
+msgstr "לא ניתן לשמור את הקובץ. {error}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Some characters cannot be saved as {encoding}. Nothing was saved."
+msgstr "לא ניתן לשמור חלק מהתווים בקידוד {encoding}. דבר לא נשמר."
+
+#: src/pagebars.cpp
+msgid "Save as UTF-8"
+msgstr "שמירה בקידוד UTF-8"
+
+#: src/pagebars.cpp
+msgid "Syntax highlighting is off for this large file."
+msgstr "הדגשת התחביר כבויה עקב גודל הקובץ."
+
+#: src/pagebars.cpp
+msgid "Highlight Anyway"
+msgstr "הדגשה בכל זאת"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Saving would replace the characters that could not be read as {encoding}."
+msgstr "השמירה תחליף את התווים שלא נקראו בקידוד {encoding}."
+
+#: src/pagebars.cpp
+msgid "Save Anyway"
+msgstr "שמירה בכל זאת"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "This file mixes line endings. Saving will use {ending} throughout."
+msgstr "הקובץ מכיל סיומי שורות מסוגים שונים. בשמירה יוחל הסיום {ending} על כל השורות."
+
+#: src/pagebars.cpp
+msgid "OK"
+msgstr "אישור"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Replaced {n} occurrence"
+msgid_plural "Replaced {n} occurrences"
+msgstr[0] "הוחלף מופע {n}"
+msgstr[1] "הוחלפו {n} מופעים"
+
+#: src/pagebars.cpp
+msgid "Find"
+msgstr "חיפוש"
+
+#: src/pagebars.cpp
+msgid "Match Case"
+msgstr "הבחנה בין אותיות גדולות לקטנות"
+
+#: src/pagebars.cpp
+msgid "Whole Words"
+msgstr "מילים שלמות"
+
+#: src/pagebars.cpp
+msgid "Regular Expression"
+msgstr "ביטוי רגולרי"
+
+#: src/pagebars.cpp
+msgid "In Selection"
+msgstr "בתחום הבחירה"
+
+#: src/pagebars.cpp
+msgid "Replace with"
+msgstr "החלפה ב־"
+
+#: src/pagebars.cpp
+msgid "Replace"
+msgstr "החלפה"
+
+#: src/pagebars.cpp
+msgid "Replace All"
+msgstr "החלפת הכול"
+
+#. TRANSLATORS: beside the find field, when the search is not a valid regular expression.
+#: src/pagebars.cpp
+msgid "Invalid"
+msgstr "לא תקין"
+
+#. TRANSLATORS: beside the find field, when the search has continued from the other end of the document.
+#: src/pagebars.cpp
+msgid "Wrapped"
+msgstr "החיפוש חזר להתחלה"
+
+#: src/pagebars.cpp
+msgid "No matches"
+msgstr "אין התאמות"
+
+#. TRANSLATORS: the current match and the number of matches, such as "2 of 5".
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{index} of {count}"
+msgstr "{index} מתוך {count}"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "{n} match"
+msgid_plural "{n} matches"
+msgstr[0] "התאמה {n}"
+msgstr[1] "{n} התאמות"
+
+#. TRANSLATORS: {count} is the number of lines; a column number can follow the line number after a colon.
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Go to line (1–{count}), :column"
+msgstr "מעבר לשורה (1–{count}), :עמודה"
+
+#: src/pagebars.cpp
+#, python-brace-format
+msgid "Opening “{name}”…"
+msgstr "פתיחת ״{name}״…"
+
+#: src/syntax.cpp
+msgid "Plain Text"
+msgstr "טקסט רגיל"
+
+#. TRANSLATORS: an encoding menu entry; the codec name in parentheses stays as it is.
+#: src/textcodec.cpp
+msgid "Unicode (UTF-8)"
+msgstr "יוניקוד (UTF-8)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 LE)"
+msgstr "יוניקוד (UTF-16 LE)"
+
+#: src/textcodec.cpp
+msgid "Unicode (UTF-16 BE)"
+msgstr "יוניקוד (UTF-16 BE)"
+
+#: src/textcodec.cpp
+msgid "Chinese Simplified (GB18030)"
+msgstr "סינית מפושטת (GB18030)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5)"
+msgstr "סינית מסורתית (Big5)"
+
+#: src/textcodec.cpp
+msgid "Chinese Traditional (Big5-HKSCS)"
+msgstr "סינית מסורתית (Big5-HKSCS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (Shift_JIS)"
+msgstr "יפנית (Shift_JIS)"
+
+#: src/textcodec.cpp
+msgid "Japanese (EUC-JP)"
+msgstr "יפנית (EUC-JP)"
+
+#: src/textcodec.cpp
+msgid "Korean (EUC-KR)"
+msgstr "קוריאנית (EUC-KR)"
+
+#: src/textcodec.cpp
+msgid "Western (Windows-1252)"
+msgstr "מערב אירופה (Windows-1252)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-1)"
+msgstr "מערב אירופה (ISO-8859-1)"
+
+#: src/textcodec.cpp
+msgid "Western (ISO-8859-15)"
+msgstr "מערב אירופה (ISO-8859-15)"
+
+#: src/textcodec.cpp
+msgid "Central European (Windows-1250)"
+msgstr "מרכז אירופה (Windows-1250)"
+
+#: src/textcodec.cpp
+msgid "Central European (ISO-8859-2)"
+msgstr "מרכז אירופה (ISO-8859-2)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (Windows-1251)"
+msgstr "קירילית (Windows-1251)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-R)"
+msgstr "קירילית (KOI8-R)"
+
+#: src/textcodec.cpp
+msgid "Cyrillic (KOI8-U)"
+msgstr "קירילית (KOI8-U)"
+
+#: src/textcodec.cpp
+msgid "Greek (Windows-1253)"
+msgstr "יוונית (Windows-1253)"
+
+#: src/textcodec.cpp
+msgid "Turkish (Windows-1254)"
+msgstr "טורקית (Windows-1254)"
+
+#: src/textcodec.cpp
+msgid "Hebrew (Windows-1255)"
+msgstr "עברית (Windows-1255)"
+
+#: src/textcodec.cpp
+msgid "Arabic (Windows-1256)"
+msgstr "ערבית (Windows-1256)"
+
+#: src/textcodec.cpp
+msgid "Baltic (Windows-1257)"
+msgstr "בלטית (Windows-1257)"
+
+#: src/textcodec.cpp
+msgid "Vietnamese (Windows-1258)"
+msgstr "וייטנאמית (Windows-1258)"
+
+#: src/textcodec.cpp
+msgid "Thai (Windows-874)"
+msgstr "תאית (Windows-874)"
+
+#: cutefish-text-editor.desktop
+msgid "Edit plain text files"
+msgstr "עריכת קובצי טקסט רגיל"
+
+#: cutefish-text-editor.desktop
+msgid "Text;Editor;Plain;Notes;Code;"
+msgstr "טקסט;עורך;רגיל;פתקים;קוד;"
